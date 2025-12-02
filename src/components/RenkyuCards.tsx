@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Renkyu } from "../../lib/renkyu";
 import RenkyCard from "./RenkyuCard";
-import startOfDay from "date-fns/startOfDay/index.js";
+import { startOfDay } from "date-fns";
 
 type Props = {
   year: number;

@@ -1,6 +1,5 @@
 import holiday_jp from "@holiday-jp/holiday_jp";
-import startOfDay from "date-fns/startOfDay/index.js";
-import add from "date-fns/add/index.js";
+import { add, startOfDay } from "date-fns";
 
 function isNonBusinessDay(d: Date): boolean {
   return holiday_jp.isHoliday(d) || d.getDay() === 0 || d.getDay() === 6;

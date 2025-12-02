@@ -1,5 +1,5 @@
 import type { Renkyu } from "../../lib/renkyu";
-import { FaHeart } from "react-icons/fa/index.js";
+import { FaHeart } from "react-icons/fa";
 
 const char = "♥";
 

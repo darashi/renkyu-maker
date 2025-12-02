@@ -12,16 +12,18 @@
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
-    "@holiday-jp/holiday_jp": "^2.4.0",
+    "@holiday-jp/holiday_jp": "^2.5.1",
     "astro": "^5.16.3",
     "daisyui": "^5.5.5",
-    "date-fns": "^2.30.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-icons": "^4.12.0",
+    "date-fns": "^4.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-icons": "^5.5.0",
     "tailwindcss": "^4.1.17"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.1.17"
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3"
   }
 }

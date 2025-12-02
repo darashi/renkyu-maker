@@ -1,5 +1,5 @@
-import format from "date-fns/format/index.js";
-import ja from "date-fns/locale/ja/index.js";
+import { format } from "date-fns";
+import { ja } from "date-fns/locale";
 
 type Props = {
   date: Date;
