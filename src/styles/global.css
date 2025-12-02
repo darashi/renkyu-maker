@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: retro --default;
+}
+
+@theme {
+  --color-heart: rgb(239, 153, 149);
+  --color-heart-dark: rgb(229, 88, 82);
+}
