@@ -10,7 +10,9 @@ type Props = {
 function Hearts({ num }: { num: number }) {
   const hearts = [];
   for (let i = 0; i < num; i++) {
-    hearts.push(<FaHeart className="inline mx-0.5" size={16} />);
+    hearts.push(
+      <FaHeart key={i} className="inline mx-0.5" size={16} />
+    );
   }
   return <>{hearts}</>;
 }
