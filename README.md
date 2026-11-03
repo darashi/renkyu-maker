@@ -6,6 +6,9 @@ https://darashi.github.io/renkyu-maker/
 
 ## 開発
 
+Node.js 22.23.4 以降が必要です。
+
 ```
+npm install
 npm run dev
 ```
